@@ -29,5 +29,8 @@ int main()
     std::cout << "Atlag: " << atlag << std::endl;
 
     delete[] b;
+
+    std::cout << "A program lefutott" << std::endl;
+    
     return 0;
 }
